@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>民宿かまや｜四万十大正の1日1組の古民家</title>
+<meta name="description" content="高知県四万十町大正、梼原川の自然に包まれた古民家民宿「民宿かまや」。1日1組限定の一棟貸しで、最大5名様まで。素泊まり7,000円、朝食付き8,000円、2食付き11,000円（税込・お一人様）。ご予約・お問い合わせはお電話で。">
+<meta name="theme-color" content="#12262d">
+<meta property="og:title" content="民宿かまや｜四万十大正の1日1組の古民家">
+<meta property="og:description" content="四万十の静けさは、1日1組のもの。梼原川の自然に包まれた、一棟貸しの古民家民宿です。ご予約はお電話で。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1437482078695-73f5ca6c96e2?q=80&amp;w=1200&amp;h=630&amp;auto=format&amp;fit=crop">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2312262d'/%3E%3Ctext x='32' y='45' font-size='38' text-anchor='middle' fill='%23edefea' font-family='serif'%3Eか%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500&amp;family=Shippori+Mincho:wght@500;600&amp;display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "民宿かまや",
+  "address": {
+    "@type": "PostalAddress",
+    "addressRegion": "高知県",
+    "addressLocality": "高岡郡四万十町",
+    "streetAddress": "大正大奈路78"
+  },
+  "telephone": "090-3185-2607"
+}
+</script>
+<script>document.documentElement.classList.add('js');</script>
+<style>
+/* ---------- 変数 ---------- */
+:root {
+  /* 基調色：川の淵 */
+  --deep: #12262d;
+  --deep-soft: #4a5c61;
+  --deep-line: rgba(18, 38, 45, .2);
+  /* 淡色：障子紙 */
+  --paper: #edefea;
+  --paper-soft: #b9c6c5;
+  --paper-line: rgba(237, 239, 234, .24);
+  /* アクセント：黄葉（電話ボタン専用） */
+  --leaf: #e2ae4a;
+  --leaf-hover: #eec06a;
+
+  --serif: "Shippori Mincho", "Hiragino Mincho ProN", "Yu Mincho", serif;
+  --sans: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", sans-serif;
+
+  --size-hero: 2.8125rem;
+  --size-large: 2rem;
+  --size-heading: 1.625rem;
+  --size-sub: 1.25rem;
+  --size-body: 1rem;
+  --size-note: .75rem;
+  --size-logo: clamp(3.25rem, min(17vw, 9.6svh), 5.5rem);
+
+  --s1: 8px;
+  --s2: 16px;
+  --s3: 24px;
+  --s4: 40px;
+  --s5: 64px;
+  --s6: 96px;
+  --section: 88px;
+  --gutter: 20px;
+  --container: 1100px;
+  --radius: 2px;
+  --bar: 56px;
+  --photo: saturate(.86) contrast(1.05);
+}
+@media (min-width: 768px) {
+  :root {
+    --size-hero: 3.5rem;
+    --size-large: 2.5rem;
+    --size-heading: 2rem;
+    --size-sub: 1.5rem;
+    --size-logo: clamp(5rem, min(11vw, 13.5svh), 8.5rem);
+    --section: 120px;
+    --gutter: 40px;
+  }
+}
+
+/* ---------- 基本 ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--deep);
+  color: var(--deep);
+  font: 400 var(--size-body)/1.8 var(--sans);
+  -webkit-font-smoothing: antialiased;
+  line-break: strict;
+}
+h1, h2, h3, p, dl, dd, figure { margin: 0; }
+h2, h3 {
+  font-family: var(--serif);
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: .08em;
+}
+h2 { font-size: var(--size-heading); }
+h3 { font-size: var(--size-sub); }
+img { display: block; width: 100%; object-fit: cover; filter: var(--photo); }
+a { color: inherit; }
+button { font: inherit; color: inherit; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+.phrase { display: inline-block; }
+.digit { text-orientation: upright; }
+
+.container {
+  width: 100%;
+  max-width: calc(var(--container) + var(--gutter) * 2);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+.section { padding-block: var(--section); }
+.section-light { background: var(--paper); color: var(--deep); }
+.section-dark { background: var(--deep); color: var(--paper); }
+.label {
+  margin-bottom: var(--s2);
+  font: 500 .875rem/1.4 var(--serif);
+  letter-spacing: .08em;
+  color: var(--deep-soft);
+}
+.section-dark .label { color: var(--paper-soft); }
+.note { font-size: var(--size-note); line-height: 1.6; color: var(--deep-soft); }
+.section-dark .note { color: var(--paper-soft); }
+
+.tel-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 64px;
+  padding: var(--s2) var(--s3);
+  border-radius: var(--radius);
+  background: var(--leaf);
+  color: var(--deep);
+  font-weight: 500;
+  letter-spacing: .04em;
+  text-decoration: none;
+  transition: background-color .2s;
+}
+.tel-button:hover { background: var(--leaf-hover); }
+.tel-button:focus-visible { outline-color: var(--paper); }
+.tel-icon { flex: none; width: 20px; height: 20px; fill: currentColor; }
+.tel-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-family: var(--serif);
+  font-size: var(--size-sub);
+  font-weight: 600;
+  letter-spacing: .04em;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .3em;
+  white-space: nowrap;
+}
+
+/* ---------- ヘッダー ---------- */
+.site-header {
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: 2;
+  padding-top: env(safe-area-inset-top);
+  color: var(--paper);
+}
+.header-inner { display: flex; align-items: center; justify-content: space-between; min-height: 64px; }
+.header-name { font: 600 1rem/1.4 var(--serif); letter-spacing: .2em; }
+.header-tel {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  font-size: .875rem;
+  text-decoration: none;
+}
+.header-tel:hover { text-decoration: underline; text-underline-offset: .4em; }
+.header-tel .tel-icon { width: 16px; height: 16px; }
+
+/* ---------- ファーストビュー ---------- */
+.hero {
+  position: relative;
+  display: flex;
+  min-height: 100vh;
+  min-height: 100svh;
+  overflow: hidden;
+  background: #1b3038;
+  color: var(--paper);
+}
+.hero-photo { position: absolute; inset: 0; height: 100%; object-position: 62% 50%; animation: drift 20s ease-out both; }
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to bottom, rgba(10, 24, 29, .62), rgba(10, 24, 29, .3) 32%, rgba(10, 24, 29, .42) 58%, rgba(10, 24, 29, .9));
+}
+@keyframes drift { from { transform: scale(1); } to { transform: scale(1.08); } }
+.hero-inner {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--s3);
+  padding-top: calc(80px + env(safe-area-inset-top));
+  padding-bottom: calc(var(--s4) + env(safe-area-inset-bottom));
+}
+.hero-title { display: flex; flex-direction: row-reverse; justify-content: space-between; gap: var(--s3); }
+.hero-name {
+  writing-mode: vertical-rl;
+  margin-right: -.08em;
+  font: 600 var(--size-logo)/1 var(--serif);
+  letter-spacing: .12em;
+  white-space: nowrap;
+}
+.hero-catch {
+  writing-mode: vertical-rl;
+  align-self: flex-end;
+  font: 500 clamp(1.375rem, 3.9svh, 1.75rem)/1.8 var(--serif);
+  letter-spacing: .12em;
+  white-space: nowrap;
+}
+.hero-sub { margin-bottom: var(--s3); }
+.hero .tel-button { width: 100%; }
+
+/* ---------- 選ばれる理由 ---------- */
+.reasons-head { margin-bottom: var(--s5); }
+.reason { display: grid; gap: var(--s3); }
+.reason + .reason { margin-top: var(--s5); }
+.reason-photo { margin-inline: calc(var(--gutter) * -1); background: #2c4144; }
+.reason-photo img { height: auto; aspect-ratio: 3 / 2; }
+.reason-number {
+  display: flex;
+  align-items: center;
+  gap: var(--s2);
+  margin-bottom: var(--s2);
+  font: 500 1.25rem/1 var(--serif);
+  letter-spacing: .08em;
+}
+.reason-number::after { content: ""; flex: 1; height: 1px; background: var(--deep-line); }
+.reason h3 { margin-bottom: var(--s2); }
+.reasons .note { margin-top: var(--s4); }
+
+/* ---------- 宿の紹介 ---------- */
+.stay { padding-top: 0; }
+.stay-photo { position: relative; overflow: hidden; background: #0b1518; }
+.stay-photo img { height: auto; aspect-ratio: 4 / 5; object-position: 53% 50%; }
+/* 障子が左右に開いて庭が見える演出（1回だけ） */
+.shoji { display: none; }
+.js .shoji {
+  display: block;
+  position: absolute;
+  inset-block: 0;
+  width: 50.2%;
+  border: 8px solid #1a1512;
+  background-color: #d9d8cf;
+  background-image:
+    linear-gradient(to right, #2a221c 2px, transparent 2px),
+    linear-gradient(to bottom, #2a221c 2px, transparent 2px);
+  background-size: 25% 100%, 100% 12.5%;
+  background-position: -2px 0, 0 -2px;
+  transition: transform 1.6s cubic-bezier(.6, 0, .2, 1) .15s;
+}
+.shoji-left { left: 0; }
+.shoji-right { right: 0; }
+.stay-photo.is-open .shoji-left { transform: translateX(-101%); }
+.stay-photo.is-open .shoji-right { transform: translateX(101%); }
+.stay-body { padding-top: var(--s2); }
+.stay-photo-note { text-align: right; }
+.stay-text { margin-top: var(--s4); }
+.stay-copy p + p { margin-top: var(--s2); }
+.stay-text h2 { margin-bottom: var(--s3); font-size: var(--size-large); }
+
+/* ---------- 宿泊案内 ---------- */
+.plans { margin-top: var(--s4); border-top: 1px solid var(--deep); }
+.plan {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--s2);
+  padding-block: var(--s3);
+  border-bottom: 1px solid var(--deep-line);
+}
+.plan dt { font: 600 1.125rem/1.4 var(--serif); letter-spacing: .08em; }
+.plan dt small { display: block; margin-top: 4px; font: 400 var(--size-note)/1.6 var(--sans); letter-spacing: 0; color: var(--deep-soft); }
+.plan dd { font: 600 var(--size-large)/1.2 var(--serif); font-variant-numeric: lining-nums; white-space: nowrap; }
+.plan dd small { margin-left: 4px; font-size: var(--size-body); }
+.price-note { margin-top: var(--s2); }
+.facts { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s3) var(--s2); margin-top: var(--s5); }
+.facts dt { font-size: .875rem; color: var(--deep-soft); }
+.facts dd { font: 600 var(--size-sub)/1.4 var(--serif); }
+.facts dd small { margin-left: 2px; font-size: var(--size-body); }
+.guide-tel { margin-top: var(--s4); padding-top: var(--s3); border-top: 1px solid var(--deep); }
+
+/* ---------- アクセス ---------- */
+.access-grid { display: grid; gap: var(--s4); }
+.access-info dl { margin-top: var(--s4); }
+.access-info dl > div { padding-block: var(--s2); border-top: 1px solid var(--paper-line); }
+.access-info dt { font-size: .875rem; color: var(--paper-soft); }
+.map-link { display: inline-flex; align-items: center; min-height: 44px; text-underline-offset: .4em; text-decoration-thickness: 1px; }
+.map { background: #dfe3dd; }
+.map iframe { display: block; width: 100%; height: 360px; border: 0; }
+
+/* ---------- よくある質問 ---------- */
+.faq-list { margin-top: var(--s4); border-top: 1px solid var(--deep); }
+.faq-item { border-bottom: 1px solid var(--deep-line); }
+.faq-item h3 { font-size: 1.125rem; letter-spacing: .04em; }
+.faq-button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s2);
+  width: 100%;
+  min-height: 72px;
+  padding: var(--s2) 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  letter-spacing: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.faq-mark { position: relative; flex: none; width: 16px; height: 16px; }
+.faq-mark::before, .faq-mark::after {
+  content: "";
+  position: absolute;
+  top: 7px;
+  left: 0;
+  width: 16px;
+  height: 1px;
+  background: currentColor;
+  transition: transform .3s;
+}
+.faq-mark::after { transform: rotate(90deg); }
+.faq-button[aria-expanded="true"] .faq-mark::after { transform: rotate(0); }
+.js .faq-panel { display: grid; grid-template-rows: 0fr; visibility: hidden; transition: grid-template-rows .3s ease, visibility .3s; }
+.js .faq-panel.is-open { grid-template-rows: 1fr; visibility: visible; }
+.faq-panel > div { overflow: hidden; }
+.faq-panel p { padding: 0 var(--s4) var(--s3) 0; }
+.faq-panel a { display: inline-block; padding-block: 8px; margin-block: -8px; white-space: nowrap; }
+
+/* ---------- 最終CTA ---------- */
+.closing { position: relative; overflow: hidden; background: #1b3038; color: var(--paper); }
+.closing-photo { position: absolute; inset: 0; height: 100%; }
+.closing::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(18, 38, 45, .7), rgba(18, 38, 45, .72) 60%, #12262d); }
+.closing-inner { position: relative; z-index: 1; padding-block: 120px 96px; text-align: center; }
+.closing h2 { margin-bottom: var(--s3); font-size: var(--size-large); }
+.closing .tel-button { width: 100%; max-width: 480px; min-height: 80px; margin-top: var(--s4); font-size: 1.125rem; }
+.closing-tel { margin-top: var(--s2); }
+
+/* ---------- フッター ---------- */
+.site-footer { padding-block: var(--s5) var(--s4); background: var(--deep); color: var(--paper); }
+.footer-name { margin-bottom: var(--s2); font: 600 var(--size-sub)/1.4 var(--serif); letter-spacing: .2em; }
+.footer-about { margin-top: var(--s3); font-size: .875rem; color: var(--paper-soft); }
+.footer-credit { margin-top: var(--s4); padding-top: var(--s2); border-top: 1px solid var(--paper-line); font-size: .6875rem; line-height: 1.7; color: #9fb0b0; overflow-wrap: anywhere; }
+
+/* ---------- スマホ用 固定バー ---------- */
+.call-bar {
+  position: fixed;
+  inset: auto 0 0;
+  z-index: 10;
+  padding-bottom: env(safe-area-inset-bottom);
+  background: var(--leaf);
+  visibility: hidden;
+  transform: translateY(100%);
+  transition: transform .3s ease, visibility .3s;
+}
+.call-bar.is-visible { visibility: visible; transform: none; }
+.call-bar a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  height: var(--bar);
+  color: var(--deep);
+  font-weight: 500;
+  letter-spacing: .08em;
+  text-decoration: none;
+}
+.call-bar a:focus-visible { outline-color: var(--deep); outline-offset: -6px; }
+@media (max-width: 767px) {
+  body { padding-bottom: calc(var(--bar) + env(safe-area-inset-bottom)); }
+}
+
+/* ---------- スクロール時のフェードイン ---------- */
+.js .reveal { opacity: 0; transform: translateY(16px); transition: opacity .6s ease, transform .6s ease; }
+.js .reveal.is-shown { opacity: 1; transform: none; }
+
+/* ---------- 768px以上 ---------- */
+@media (min-width: 768px) {
+  .call-bar { display: none; }
+  .header-inner { min-height: 80px; }
+
+  .hero-photo { object-position: 50% 60%; }
+  .hero::after {
+    background:
+      linear-gradient(to top, rgba(10, 24, 29, .82), rgba(10, 24, 29, .1) 60%),
+      linear-gradient(to left, rgba(10, 24, 29, .6), rgba(10, 24, 29, .2) 70%);
+  }
+  .hero-inner { flex-direction: row-reverse; align-items: stretch; padding-top: 104px; padding-bottom: var(--s5); }
+  .hero-title { gap: clamp(24px, 4vw, 56px); }
+  .hero-catch { align-self: flex-start; font-size: clamp(1.625rem, min(3.4vw, 5svh), 2.5rem); }
+  .hero-lead { align-self: flex-end; }
+  .hero .tel-button { width: auto; padding-inline: var(--s4); }
+
+  .reasons-head { margin-bottom: var(--s6); }
+  .reason { grid-template-columns: 7fr 5fr; align-items: end; gap: var(--s4); }
+  .reason + .reason { margin-top: var(--s6); }
+  .reason-photo { margin-inline: 0; }
+  .reason:nth-of-type(even) { grid-template-columns: 5fr 7fr; }
+  .reason:nth-of-type(even) .reason-photo { order: 2; }
+
+  .stay-photo img { aspect-ratio: auto; height: min(88vh, 66.4vw); object-position: 50% 60%; }
+  .js .shoji { border-width: 16px; background-size: 16.666% 100%, 100% 20%; }
+  .stay-text { display: grid; grid-template-columns: 1fr auto; align-items: start; gap: var(--s5); margin-top: var(--s5); }
+  .stay-heading { order: 2; display: flex; gap: var(--s3); }
+  .stay-heading h2 { writing-mode: vertical-rl; margin: 0; line-height: 1.6; letter-spacing: .12em; white-space: nowrap; }
+  .stay-copy { align-self: end; max-width: 30em; }
+
+  .plan { padding-block: 32px; }
+  .plan dt { display: flex; align-items: baseline; gap: var(--s2); font-size: var(--size-sub); }
+  .facts { grid-template-columns: repeat(4, 1fr); }
+  .guide-tel { display: flex; align-items: center; justify-content: space-between; gap: var(--s4); }
+
+  .map iframe { height: 480px; }
+  .faq-item h3 { font-size: 1.25rem; }
+  .faq-button { min-height: 88px; }
+  .closing-inner { padding-block: 160px 120px; }
+  .footer-grid { display: flex; align-items: flex-end; justify-content: space-between; gap: var(--s4); }
+}
+
+/* ---------- 1024px以上 ---------- */
+@media (min-width: 1024px) {
+  .reason { gap: var(--s5); }
+  .access-grid { grid-template-columns: 5fr 7fr; gap: var(--s5); }
+  .faq-grid { display: grid; grid-template-columns: 5fr 7fr; gap: var(--s5); }
+  .faq-list { margin-top: 0; }
+}
+
+/* ---------- 高さのない画面 ---------- */
+@media (max-height: 600px) {
+  :root { --size-logo: clamp(2.5rem, 8.4svh, 5rem); }
+  .hero-inner { gap: var(--s2); padding-top: calc(64px + env(safe-area-inset-top)); padding-bottom: calc(var(--s3) + env(safe-area-inset-bottom)); }
+  .hero-catch { font-size: 1.25rem; }
+  .hero-sub { margin-bottom: var(--s2); }
+  .hero .tel-button { min-height: 56px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .js .reveal { opacity: 1; transform: none; }
+  .js .shoji { display: none; }
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="icon-tel" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02z"/></symbol>
+</svg>
+
+<!-- ヘッダー -->
+<header class="site-header">
+  <div class="container header-inner">
+    <p class="header-name">民宿かまや</p>
+    <a class="header-tel" href="tel:09031852607"><svg class="tel-icon" aria-hidden="true"><use href="#icon-tel"/></svg>電話する</a>
+  </div>
+</header>
+
+<main>
+
+  <!-- ファーストビュー -->
+  <section class="hero" id="hero" aria-labelledby="hero-name">
+    <img class="hero-photo" width="1600" height="1067" loading="eager" fetchpriority="high" alt="緑の山間を、岩のあいだを縫って流れる澄んだ川"
+      src="https://images.unsplash.com/photo-1437482078695-73f5ca6c96e2?q=80&amp;w=1600&amp;auto=format&amp;fit=crop"
+      srcset="https://images.unsplash.com/photo-1437482078695-73f5ca6c96e2?q=80&amp;w=800&amp;h=1400&amp;crop=focalpoint&amp;fp-x=.62&amp;fp-y=.5&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1437482078695-73f5ca6c96e2?q=80&amp;w=1600&amp;auto=format&amp;fit=crop 1600w"
+      sizes="100vw"
+      onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1476231682828-37e571bc172f?q=80&amp;w=1600&amp;auto=format&amp;fit=crop'">
+    <div class="container hero-inner">
+      <div class="hero-title">
+        <h1 class="hero-name" id="hero-name">民宿かまや</h1>
+        <p class="hero-catch">四万十の静けさは、<br><span class="digit">1</span>日<span class="digit">1</span>組のもの。</p>
+      </div>
+      <div class="hero-lead">
+        <p class="hero-sub"><span class="phrase">高知県四万十町大正、</span><span class="phrase">梼原川の自然に包まれた宿。</span><br>離れの古民家を、一棟まるごと貸し切りで。</p>
+        <a class="tel-button" href="tel:09031852607"><svg class="tel-icon" aria-hidden="true"><use href="#icon-tel"/></svg>電話で予約・問い合わせる</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 選ばれる理由 -->
+  <section class="section section-light reasons" aria-labelledby="reasons-title">
+    <div class="container">
+      <div class="reasons-head reveal">
+        <p class="label" lang="en">Reason</p>
+        <h2 id="reasons-title"><span class="phrase">今夜、この宿にいるのは</span><span class="phrase">自分たちだけ。</span></h2>
+      </div>
+
+      <article class="reason">
+        <div class="reason-photo reveal">
+          <img width="1200" height="800" loading="lazy" alt="深い森のなかを通る、一本の山道を見下ろした風景"
+            src="https://images.unsplash.com/photo-1476231682828-37e571bc172f?q=80&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop"
+            srcset="https://images.unsplash.com/photo-1476231682828-37e571bc172f?q=80&amp;w=800&amp;h=533&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1476231682828-37e571bc172f?q=80&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop 1200w"
+            sizes="(min-width: 768px) 620px, 100vw"
+            onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop'">
+        </div>
+        <div class="reveal">
+          <p class="reason-number" aria-hidden="true">01</p>
+          <h3><span class="phrase">1日1組限定。</span><span class="phrase">一棟まるごと貸し切り。</span></h3>
+          <p>お泊まりいただくのは、1日に1組だけです。ほかのお客様を気にせず、家族や友人と過ごせます。</p>
+        </div>
+      </article>
+
+      <article class="reason">
+        <div class="reason-photo reveal">
+          <img width="1200" height="800" loading="lazy" alt="朝霧がかかる、緑の濃い山の木々"
+            src="https://images.unsplash.com/photo-1503435980610-a51f3ddfee50?q=80&amp;w=1200&amp;h=800&amp;crop=bottom&amp;auto=format&amp;fit=crop"
+            srcset="https://images.unsplash.com/photo-1503435980610-a51f3ddfee50?q=80&amp;w=800&amp;h=533&amp;crop=bottom&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1503435980610-a51f3ddfee50?q=80&amp;w=1200&amp;h=800&amp;crop=bottom&amp;auto=format&amp;fit=crop 1200w"
+            sizes="(min-width: 768px) 620px, 100vw"
+            onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?q=80&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop'">
+        </div>
+        <div class="reveal">
+          <p class="reason-number" aria-hidden="true">02</p>
+          <h3><span class="phrase">梼原川の自然が、</span><span class="phrase">宿をまるごと包む。</span></h3>
+          <p>場所は、四万十町大正の大奈路。川と山に囲まれた、静かな土地です。予定を詰め込まない一泊が似合います。</p>
+        </div>
+      </article>
+
+      <article class="reason">
+        <div class="reason-photo reveal">
+          <img width="1200" height="800" loading="lazy" alt="やわらかな日差しに透ける、枝先の若い葉"
+            src="https://images.unsplash.com/photo-1518173946687-a4c8892bbd9f?q=80&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop"
+            srcset="https://images.unsplash.com/photo-1518173946687-a4c8892bbd9f?q=80&amp;w=800&amp;h=533&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1518173946687-a4c8892bbd9f?q=80&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop 1200w"
+            sizes="(min-width: 768px) 620px, 100vw"
+            onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop'">
+        </div>
+        <div class="reveal">
+          <p class="reason-number" aria-hidden="true">03</p>
+          <h3><span class="phrase">縁側で、</span><span class="phrase">何もしない時間を過ごす。</span></h3>
+          <p>古き和の佇まいを残す、離れの宿です。縁側に腰を下ろして、ゆっくりくつろいでください。</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 宿の紹介 -->
+  <section class="section section-dark stay" aria-labelledby="stay-title">
+    <figure class="stay-photo" id="stay-photo">
+      <img width="1600" height="1063" loading="lazy" alt="和室の障子の先に広がる、色づいた木々と池の庭を眺める人の後ろ姿"
+        src="https://images.unsplash.com/photo-1522623349500-de37a56ea2a5?q=80&amp;w=1600&amp;auto=format&amp;fit=crop"
+        srcset="https://images.unsplash.com/photo-1522623349500-de37a56ea2a5?q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1522623349500-de37a56ea2a5?q=80&amp;w=1600&amp;auto=format&amp;fit=crop 1600w"
+        sizes="(min-width: 768px) 100vw, 190vw"
+        onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1518173946687-a4c8892bbd9f?q=80&amp;w=1600&amp;auto=format&amp;fit=crop'">
+      <span class="shoji shoji-left" aria-hidden="true"></span>
+      <span class="shoji shoji-right" aria-hidden="true"></span>
+    </figure>
+    <div class="container stay-body">
+      <p class="note stay-photo-note">写真はイメージです</p>
+      <div class="stay-text">
+        <div class="stay-heading reveal">
+          <p class="label" lang="en">Stay</p>
+          <h2 id="stay-title"><span class="phrase">縁側の先に、</span><br><span class="phrase">四季がある。</span></h2>
+        </div>
+        <div class="stay-copy reveal">
+          <p>民宿かまやは、四万十町大正の山間に建つ古民家です。余裕のある間取りの離れを、1組で使えます。</p>
+          <p>縁側から望むのは、季節ごとに変わる彩り。眺めているだけで、一日が過ぎていきます。</p>
+          <p>カフェかまやも併設しています。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 宿泊案内 -->
+  <section class="section section-light" aria-labelledby="guide-title">
+    <div class="container">
+      <div class="reveal">
+        <p class="label" lang="en">Guide</p>
+        <h2 id="guide-title"><span class="phrase">料金は3つだけ。</span><span class="phrase">食事の有無で選べます。</span></h2>
+      </div>
+      <dl class="plans reveal">
+        <div class="plan"><dt>素泊まり</dt><dd>7,000<small>円</small></dd></div>
+        <div class="plan"><dt>朝食付き</dt><dd>8,000<small>円</small></dd></div>
+        <div class="plan"><dt>2食付き<small>朝食・夕食</small></dt><dd>11,000<small>円</small></dd></div>
+      </dl>
+      <p class="note price-note">いずれもお一人様あたりの税込料金です。</p>
+      <dl class="facts reveal">
+        <div><dt>チェックイン</dt><dd>15:00<small>から</small></dd></div>
+        <div><dt>チェックアウト</dt><dd>11:00<small>まで</small></dd></div>
+        <div><dt>定員</dt><dd>最大5名様</dd></div>
+        <div><dt>未就学児</dt><dd>無料</dd></div>
+      </dl>
+      <div class="guide-tel reveal">
+        <p>ご希望の日が決まったら、お電話ください。</p>
+        <a class="tel-link" href="tel:09031852607">090-3185-2607</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- アクセス -->
+  <section class="section section-dark" aria-labelledby="access-title">
+    <div class="container access-grid">
+      <div class="access-info reveal">
+        <p class="label" lang="en">Access</p>
+        <h2 id="access-title"><span class="phrase">四万十町大正、</span><span class="phrase">梼原川の山間へ。</span></h2>
+        <dl>
+          <div><dt>所在地</dt><dd><span class="phrase">高知県高岡郡四万十町</span><span class="phrase">大正大奈路78</span><br><a class="map-link" href="https://maps.google.com/maps?q=%E9%AB%98%E7%9F%A5%E7%9C%8C%E9%AB%98%E5%B2%A1%E9%83%A1%E5%9B%9B%E4%B8%87%E5%8D%81%E7%94%BA%E5%A4%A7%E6%AD%A3%E5%A4%A7%E5%A5%88%E8%B7%AF78" target="_blank" rel="noopener">Googleマップで開く</a></dd></div>
+          <div><dt>電話番号（ご予約・お問い合わせ）</dt><dd><a class="tel-link" href="tel:09031852607">090-3185-2607</a></dd></div>
+        </dl>
+      </div>
+      <div class="map">
+        <iframe loading="lazy" title="民宿かまや（高知県高岡郡四万十町大正大奈路78）の地図" src="https://maps.google.com/maps?q=%E9%AB%98%E7%9F%A5%E7%9C%8C%E9%AB%98%E5%B2%A1%E9%83%A1%E5%9B%9B%E4%B8%87%E5%8D%81%E7%94%BA%E5%A4%A7%E6%AD%A3%E5%A4%A7%E5%A5%88%E8%B7%AF78&amp;output=embed"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- よくある質問 -->
+  <section class="section section-light" aria-labelledby="faq-title">
+    <div class="container faq-grid">
+      <div class="reveal">
+        <p class="label" lang="en">Question</p>
+        <h2 id="faq-title"><span class="phrase">電話の前に、</span><span class="phrase">気になることを。</span></h2>
+      </div>
+      <div class="faq-list reveal">
+        <div class="faq-item">
+          <h3><button class="faq-button" type="button" aria-expanded="true" aria-controls="faq-1">予約はどうすればいいですか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+          <div class="faq-panel is-open" id="faq-1"><div><p>お電話でお願いします。予約もお問い合わせも、<a href="tel:09031852607">090-3185-2607</a>のみで受け付けています。</p></div></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-button" type="button" aria-expanded="false" aria-controls="faq-2">何名まで泊まれますか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+          <div class="faq-panel" id="faq-2"><div><p>最大5名様までです。1日1組限定の一棟貸しなので、ほかの組と一緒にはなりません。未就学児は無料です。</p></div></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-button" type="button" aria-expanded="false" aria-controls="faq-3">チェックインは何時からですか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+          <div class="faq-panel" id="faq-3"><div><p>15:00からです。チェックアウトは11:00までにお願いします。</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 最終CTA -->
+  <section class="closing" aria-labelledby="closing-title">
+    <img class="closing-photo" width="1600" height="1067" loading="lazy" alt="夕暮れの空の下、幾重にも連なる山の稜線"
+      src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?q=80&amp;w=1600&amp;auto=format&amp;fit=crop"
+      srcset="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?q=80&amp;w=1600&amp;auto=format&amp;fit=crop 1600w"
+      sizes="100vw"
+      onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?q=80&amp;w=1600&amp;auto=format&amp;fit=crop'">
+    <div class="container closing-inner reveal">
+      <h2 id="closing-title"><span class="phrase">四万十の静けさは、</span><br><span class="phrase">1日1組のもの。</span></h2>
+      <p><span class="phrase">泊まりたい日と人数を、</span><span class="phrase">お電話でお聞かせください。</span></p>
+      <a class="tel-button" href="tel:09031852607"><svg class="tel-icon" aria-hidden="true"><use href="#icon-tel"/></svg>電話で予約・問い合わせる</a>
+      <p class="closing-tel"><a class="tel-link" href="tel:09031852607">090-3185-2607</a></p>
+    </div>
+  </section>
+
+</main>
+
+<!-- フッター -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-name">民宿かまや</p>
+        <p><span class="phrase">高知県高岡郡四万十町</span><span class="phrase">大正大奈路78</span></p>
+      </div>
+      <a class="tel-link" href="tel:09031852607">090-3185-2607</a>
+    </div>
+    <p class="footer-about"><span class="phrase">このサイトは民宿かまやの紹介ページです。</span><span class="phrase">掲載写真はすべてイメージです。</span></p>
+    <p class="footer-credit">このページは試作版です。制作：Web制作 沓抜勇斗／ご連絡は yutton421@gmail.com まで</p>
+  </div>
+</footer>
+
+<!-- スマホ用 固定バー -->
+<div class="call-bar" id="call-bar">
+  <a href="tel:09031852607"><svg class="tel-icon" aria-hidden="true"><use href="#icon-tel"/></svg>電話する</a>
+</div>
+
+<script>
+(function () {
+  // よくある質問の開閉
+  document.querySelectorAll('.faq-button').forEach(function (button) {
+    button.addEventListener('click', function () {
+      var open = button.getAttribute('aria-expanded') !== 'true';
+      button.setAttribute('aria-expanded', String(open));
+      document.getElementById(button.getAttribute('aria-controls')).classList.toggle('is-open', open);
+    });
+  });
+
+  var reveals = document.querySelectorAll('.reveal');
+  var stayPhoto = document.getElementById('stay-photo');
+  var bar = document.getElementById('call-bar');
+
+  if (!('IntersectionObserver' in window)) {
+    reveals.forEach(function (el) { el.classList.add('is-shown'); });
+    stayPhoto.classList.add('is-open');
+    bar.classList.add('is-visible');
+    return;
+  }
+
+  // フェードイン（同時に現れる要素は0.1秒ずつずらす）
+  var fade = new IntersectionObserver(function (entries) {
+    entries.filter(function (e) { return e.isIntersecting; }).forEach(function (e, i) {
+      e.target.style.transitionDelay = i * 0.1 + 's';
+      e.target.classList.add('is-shown');
+      fade.unobserve(e.target);
+    });
+  }, { rootMargin: '0px 0px -8% 0px' });
+  reveals.forEach(function (el) { fade.observe(el); });
+
+  // 障子を開く
+  var doors = new IntersectionObserver(function (entries) {
+    if (entries[0].isIntersecting) {
+      stayPhoto.classList.add('is-open');
+      doors.disconnect();
+    }
+  }, { threshold: 0.45 });
+  doors.observe(stayPhoto);
+
+  // ファーストビューを過ぎたら固定バーを出す
+  new IntersectionObserver(function (entries) {
+    bar.classList.toggle('is-visible', !entries[0].isIntersecting);
+  }).observe(document.getElementById('hero'));
+})();
+</script>
+<script data-goatcounter="https://yutton421.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
